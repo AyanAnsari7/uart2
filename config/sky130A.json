@@ -19,5 +19,6 @@
     "PDN_VPITCH": 40,
     "PDN_HPITCH": 40,
     "PDN_VOFFSET": 16.32,
-    "PDN_HOFFSET": 16.65
+    "PDN_HOFFSET": 16.65,
+    "IO_PIN_ORDER_CFG": "dir::config/pin_order.cfg"
 }
