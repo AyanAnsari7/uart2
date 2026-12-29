@@ -34,7 +34,7 @@
 - **Root cause:** delay cells (dlygate) used as buffers
 - **Change:** also banned sky130_fd_sc_hd__dlygate* and dlymetal*
 - **Prediction:** setup | hold ___ | slew ___ | area ___
-- **Result:** setup ___ | hold ___ | slew ___ | fanout ___ | area ___
+- **Result:** setup +0.702 | hold +0.106 | slew 0 | fanout 1 | area ___
 - **Lesson:** 
 - **Next:** 
 - **Commit:**
