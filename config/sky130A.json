@@ -16,4 +16,8 @@
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate*", "sky130_fd_sc_hd__dlymetal*", "sky130_fd_sc_hd__buf_1"],
     "RSZ_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
     "CTS_SINK_CLUSTERING_SIZE": 8
+    "PDN_VPITCH": 40,
+    "PDN_HPITCH": 40,
+    "PDN_VOFFSET": 16.32,
+    "PDN_HOFFSET": 16.65
 }
