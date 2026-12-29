@@ -1,0 +1,5 @@
+runs/
+config/runs/
+sim/obj/
+sim/*.vcd
+logs/

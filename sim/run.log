@@ -1,0 +1,26 @@
+[FAIL] t=344340000 rx good frame 1
+[FAIL] t=344350000 rx good frame 2
+[FAIL] t=346520000 rx parity error flagged
+[FAIL] t=348690000 rx framing error flagged
+[FAIL] t=353980000 break gives one frame with framing error
+[FAIL] t=355900000 break must not repeat frames
+[FAIL] t=358070000 rx recovers after break
+[FAIL] t=360020000 glitch must not create a frame
+[FAIL] t=367870000 rx tolerates fast sender
+[FAIL] t=367880000 rx tolerates slow sender
+[FAIL] t=375290000 overrun fifo byte 0 got 77
+[FAIL] t=375300000 overrun fifo byte 1 got 81
+[FAIL] t=375310000 overrun fifo byte 2 got 00
+[FAIL] t=375320000 overrun fifo byte 3 got e1
+[FAIL] t=375330000 overrun fifo byte 4 got a7
+[FAIL] t=375340000 overrun fifo byte 5 got 58
+[FAIL] t=375350000 overrun fifo byte 6 got 10
+[FAIL] t=375360000 overrun fifo byte 7 got 11
+-----------------------------------------
+FAIL: 18 of 824 checks failed
+-----------------------------------------
+[385740000] %Fatal: tb_uart.sv:253: Assertion failed in TOP.tb_uart.unnamedblk5: testbench failed
+%Error: ../tb/tb_uart.sv:253: Verilog $stop
+Aborting...
+timeout: the monitored command dumped core
+Aborted
