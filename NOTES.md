@@ -29,6 +29,16 @@
 - **Next:** find the worst setup path in pathview and see which cells add the delay
 - **Commit:**
 
+### sky130A_fix4 (2026-12-29)
+- **Problem:** fix3 failed setup (-0.575 ns), with 154 slew and 2 fanout violations
+- **Root cause:** delay cells (dlygate) used as buffers
+- **Change:** also banned sky130_fd_sc_hd__dlygate* and dlymetal*
+- **Prediction:** setup | hold ___ | slew ___ | area ___
+- **Result:** setup ___ | hold ___ | slew ___ | fanout ___ | area ___
+- **Lesson:** 
+- **Next:** 
+- **Commit:**
+
 ## Open items before tape-out
 - [ ] Own SDC (rxd false path, real I/O delays)
 - [ ] Gate-level simulation
