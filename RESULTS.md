@@ -1,6 +1,6 @@
 # uart2 results
 
-Generated 2026-12-29 07:43 by runtable.py. Do not edit by hand.
+Generated 2026-12-29 09:02 by runtable.py. Do not edit by hand.
 Slack in ns. `!` marks a failing value.
 
 ## gf180mcuD
@@ -17,7 +17,7 @@ Passing runs: none yet
 
 ## sky130A
 
-Passing runs: sky130A_fix5, sky130A_fix6
+Passing runs: sky130A_fix5, sky130A_fix6, sky130A_fix7
 
 ```
 +--------------+----------+---------+-------+--------+-----+-------+----------+----------+---------------------------+
@@ -30,5 +30,6 @@ Passing runs: sky130A_fix5, sky130A_fix6
 | sky130A_fix4 |   +0.702 |  +0.106 |     0 |    1 ! |   0 |  1825 |   14,991 |     3.52 | FAIL: fanout              |
 | sky130A_fix5 |   +0.790 |  +0.104 |     0 |      0 |   0 |  1823 |   14,966 |     3.51 | PASS                      |
 | sky130A_fix6 |   +0.785 |  +0.104 |     0 |      0 |   0 |  1823 |   14,966 |     3.52 | PASS                      |
+| sky130A_fix7 |   +0.673 |  +0.106 |     0 |      0 |   0 |  1832 |   15,138 |     3.71 | PASS                      |
 +--------------+----------+---------+-------+--------+-----+-------+----------+----------+---------------------------+
 ```
